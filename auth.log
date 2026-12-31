@@ -1,0 +1,8 @@
+
+Dec 25 10:01:02 server sshd: Failed password for root from 192.168.1.50
+Dec 25 10:01:05 server sshd: Failed password for admin from 192.168.1.50
+Dec 25 10:02:11 server sshd: Accepted password for sanjok from 192.168.1.10
+Dec 25 10:03:40 server sshd: Failed password for root from 10.0.0.7
+Dec 25 10:04:01 server sshd: Failed password for root from 192.168.1.50
+Dec 25 10:05:15 server sshd: Failed password for guest from 10.0.0.7
+Dec 25 10:06:30 server sshd: Accepted password for root from 192.168.1.50
